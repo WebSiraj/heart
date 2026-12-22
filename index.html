@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>143 • A rose for you</title>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>html,body{margin:0;height:100%;background:#0c0410;display:grid;place-items:center}canvas{height:100%;max-width:100%;aspect-ratio:9/16;object-fit:contain;touch-action:manipulation}</style>
+<canvas id="c" width="1080" height="1920" tabindex="0" aria-label="A rose made of I love you, Zahra, in 143 languages. Tap to pause. Press R to record the Reel."></canvas>
+<script>
+const NAME='Zahra';
+const L=`Bengali:আমি তোমাকে ভালোবাসি;Mi’kmaq:Kesalul;Swati:Ngiyakutsandza;Hausa:Ina son ki;Portuguese (Brazil):Eu te amo;Somali:Waan ku jeclahay;Buryat:Би шамдаа дуратайб;Marathi:माझं तुझ्यावर प्रेम आहे;Thai:ผมรักคุณ;Hebrew:אני אוהב אותך;Inuktitut:ᓇᒡᓕᒋᕙᒋᑦ;Mohawk:Konnorónhkhwa;Kyrgyz:Мен сени сүйөм;Swedish:Jag älskar dig;Esperanto:Mi amas vin;Kannada:ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ;Hiligaynon:Palangga ta ka;Yoruba:Mo nífẹ̀ẹ́ rẹ;Telugu:నేను నిన్ను ప్రేమిస్తున్నాను;Chuvash:Эпӗ сана юрататӑп;Tok Pisin:Mi lavim yu;Lingala:Nalingi yo;Japanese:愛してる;Lao:ຂ້ອຍຮັກເຈົ້າ;West Frisian:Ik hâld fan dy;Finnish:Rakastan sinua;Czech:Miluji tě;Tsonga:Ndza ku rhandza;Azerbaijani:Səni sevirəm;Nahuatl:Nimitztlazohtla;German:Ich liebe dich;Slovenian:Ljubim te;Malagasy:Tiako ianao;Burmese:ချစ်ပါတယ်;Punjabi:ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ;Indonesian:Aku cinta kamu;Haitian Creole:Mwen renmen ou;Cornish:My a’th kar;Luganda:Nkwagala;Latvian:Es mīlu tevi;Slovak:Ľúbim ťa;Odia:ମୁଁ ତୁମକୁ ଭଲପାଏ;Māori:Kei te aroha au ki a koe;Georgian:მიყვარხარ;Ilocano:Ayayatenka;Polish:Kocham cię;Manx:Ta graih aym ort;Spanish:Te amo;Romanian:Te iubesc;Dutch:Ik hou van jou;Lithuanian:Aš tave myliu;Tajik:Ман туро дӯст медорам;Sinhala:මම ඔයාට ආදරෙයි;Tongan:ʻOku ou ʻofa ʻia koe;Maltese:Inħobbok;Hindi:मुझे तुमसे प्यार है;Kapampangan:Kaluguran daka;Pangasinan:Inaro taka;Estonian:Ma armastan sind;Papiamentu:Mi stima bo;Guaraní:Rohayhu;Assamese:মই তোমাক ভাল পাওঁ;Wolof:Dama la bëgg;Alutiiq:Qunukamken;Macedonian:Те сакам;Sundanese:Abdi bogoh ka anjeun;Korean:사랑해;Igbo:A hụrụ m gị n’anya;Kazakh:Мен сені сүйемін;Pashto:زه له تا سره مینه لرم;Central Bikol:Namumutan taka;Tswana:Ke a go rata;Amharic:አፈቅርሻለሁ;Mongolian:Би чамд хайртай;Malayalam:ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു;Croatian:Volim te;Armenian:Ես քեզ սիրում եմ;Swahili:Nakupenda;Tamil:நான் உன்னைக் காதலிக்கிறேன்;Occitan:T’aimi;Irish:Tá grá agam duit;Malay:Saya sayang kamu;Turkish:Seni seviyorum;Kurdish (Kurmanji):Ez ji te hez dikim;Norwegian:Jeg elsker deg;Danish:Jeg elsker dig;Vietnamese:Anh yêu em;Kinyarwanda:Ndagukunda;Mandarin:我爱你;Quechua:Noqa munakuyki;Icelandic:Ég elska þig;Hawaiian:Aloha wau iā ʻoe;Shona:Ndinokuda;Arabic:أحبك;Luxembourgish:Ech hunn dech gär;Venda:Ndi a ni funa;Asturian:Quiérote;Galician:Quérote;Romani:Kamav tut;Urdu:مجھے تم سے پیار ہے;Ojibwe:Gizaagi'in;Welsh:Dw i’n dy garu di;Greenlandic:Asavakkit;Northern Sámi:Mun ráhkistan du;Cherokee:ᎬᎨᏳᎢ;Latin:Ego te amo;Hungarian:Szeretlek;Akan (Twi):Medɔ wo;Sakha:Мин эйигин таптыыбын;Bemba:Nalikutemwa;Italian:Ti amo;Bulgarian:Обичам те;Nepali:म तिमीलाई माया गर्छु;Albanian:Të dua;Catalan:T’estimo;Ukrainian:Я тебе кохаю;Khmer:បងស្រឡាញ់អូន;Sranan Tongo:Mi lobi yu;French:Je t’aime;Yiddish:איך האָב דיך ליב;Tagalog:Mahal kita;Persian:دوستت دارم;Bashkir:Мин һине яратам;Faroese:Eg elski teg;Fijian:Au domoni iko;Scottish Gaelic:Tha gaol agam ort;Turkmen:Men seni söýýärin;Belarusian:Я цябе кахаю;Afrikaans:Ek het jou lief;Chichewa:Ndimakukonda;Uzbek:Men seni sevaman;Xhosa:Ndiyakuthanda;English:I love you;Greek:Σε αγαπώ;Yup’ik:Kenkamken;Cebuano:Gihigugma tika;Zulu:Ngiyakuthanda;Breton:Me az kar;Russian:Я тебя люблю;Serbian:Ја те волим;Tatar:Мин сине яратам;Gujarati:હું તને પ્રેમ કરું છું;Basque:Maite zaitut`.split(';').map(s=>s.split(':'));
+console.assert(L.length==143&&new Set(L.map(a=>a[0])).size==143&&new Set(L.map(a=>a[1])).size==143,'143 check failed');
+const id=n=>L.findIndex(a=>a[0]==n),FR=id('French'),EN=id('English'),BN=id('Bengali');
+const M=Math,PI=M.PI,cl=x=>M.min(1,M.max(0,x)),sm=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)},mix=(a,b,t)=>a+(b-a)*t;
+const V=(a,b,t)=>a.map((x,i)=>mix(x,b[i],t)),sub=(a,b)=>a.map((x,i)=>x-b[i]),dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],norm=a=>{const l=M.hypot(...a)||1;return a.map(x=>x/l)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+/* geometry: u -1..1 across, v 0 base..1 tip */
+function P(i,u,v,t){
+ if(i<32){const f=i/31,o=sm(2.3+i*.2,7.3+i*.23,t),len=1.55-.7*f,th=mix(.08+.1*(1-f),mix(1.4,.22,f),o),lip=sm(.72,1,v),
+  r=.03+.13*(1-f)+len*(M.sin(th)*v+.24*M.sin(PI*v)*(1-.4*o))+o*.14*lip*lip-(1-o)*.28*v*v*v*len+.05*u*u*v,
+  y=len*M.cos(th)*v-o*.11*lip*lip+.035*M.sin(u*9+i*2.1)*M.pow(v,6)+.07*u*u*v,
+  a=i*2.39996+u*(1.12-.15*f)*M.pow(M.sin(PI*(.12+.72*v)),.6)+.05*M.sin(v*5+i);
+  return[r*M.cos(a),y+f*.08,r*M.sin(a)]}
+ const sx=x=>.12*M.sin(x*2.4);
+ if(i<37){const a=(i-32)*1.2566+.3+u*.28*(1-v),r=.1+.75*v;return[r*M.cos(a),.05-.45*v*v,r*M.sin(a)]}
+ if(i<40){const k=i-37,a=k*2.3+.8,y0=-.7-k*.45,w=.3*M.sin(PI*v)*(1-.3*v)*(1+.07*M.abs(M.sin(v*38))),r=.08+v,c=M.cos(a),s=M.sin(a);
+  return[sx(-y0)+r*c-u*w*s,y0+.35*M.sin(v*2.2)+.08*u*u,r*s+u*w*c]}
+ const a=u*PI;return[sx(v*2.4)+.055*M.cos(a),-v*2.6,.055*M.sin(a)]}
+/* atlas */
+const at=document.createElement('canvas');at.width=4096;at.height=2304;
+const strokes=[];
+function atlas(){const g=at.getContext('2d',{willReadFrequently:true});g.clearRect(0,0,4096,2304);g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';
+ for(let k=0;k<144;k++){const s=L[k%143][1],rtl=/[\u0590-\u06ff]/.test(s),str=s+' '+NAME,x=k%8*512,y=(k/8|0)*128;g.direction=rtl?'rtl':'ltr';
+  let z=70;g.font=`${z}px "Instrument Serif",serif`;const w=g.measureText(str).width;if(w>480)g.font=`${z*480/w}px "Instrument Serif",serif`;g.fillText(str,x+256,y+64);
+  if(k<143){const d=g.getImageData(x,y,512,128).data,p=[];for(let q=3;q<d.length;q+=4*7)if(d[q]>150){const n=q>>2;p.push([(n%512)/512,(n/512|0)/128])}strokes[k]=p}}}
+const out=document.getElementById('c'),x=out.getContext('2d'),glc=document.createElement('canvas');glc.width=1080;glc.height=1920;
+const gl=glc.getContext('webgl2',{preserveDrawingBuffer:true});
+function prog(v,f){const p=gl.createProgram();for(const[s,t]of[[v,35633],[f,35632]]){const h=gl.createShader(t);gl.shaderSource(h,'#version 300 es\nprecision highp float;precision highp int;'+s);gl.compileShader(h);if(!gl.getShaderParameter(h,35713))throw gl.getShaderInfoLog(h);gl.attachShader(p,h)}gl.linkProgram(p);return p}
+const NU=25,NV=33,N=41,S=6,verts=new Float32Array(N*NU*NV*S),index=[];
+for(let i=0;i<N;i++)for(let b=0;b<NV-1;b++)for(let a=0;a<NU-1;a++){const q=i*NU*NV+b*NU+a;index.push(q,q+1,q+NU,q+1,q+NU+1,q+NU)}
+const ND=26000,dust=[],pts=new Float32Array((ND+260)*7);
+let surf,point,vb,pb,va,pa;
+function init(){
+ surf=prog(`layout(location=0)in vec3 p;layout(location=1)in vec3 q;uniform mat4 m;out vec2 uv;out float id,d;void main(){uv=q.xy;id=q.z;gl_Position=m*vec4(p,1);d=gl_Position.w;}`,
+ `in vec2 uv;in float id,d;uniform sampler2D T;uniform float near,focus;out vec4 o;
+ void main(){int i=int(id+.5);float s=uv.x,v=uv.y;
+ vec2 a=dFdx(uv),b=dFdy(uv);if(a.x*(-b.y)-b.x*(-a.y)>0.)s=1.-s;
+ if(i!=21&&d<focus&&near>fract(sin(dot(gl_FragCoord.xy,vec2(12.9,78.2)))*43758.5))discard;
+ float C=i<32?3.:1.,R=i<32?14.:i<37?8.:i<40?12.:30.;if(i==40)C=1.;
+ vec2 g=vec2(s*C,(1.-v)*R);int c=int(min(g.x,C-1.)),r=int(min(g.y,R-1.));
+ int k=(i*42+r*3+c)%143;
+ if(i==21&&c==1){if(r==4)k=${FR};if(r==5)k=${EN};if(r==6)k=${BN};}
+ vec2 f=vec2(g.x-float(c),g.y-float(r));
+ float ink=textureGrad(T,(vec2(k%8,k/8)+f)/vec2(8,18),vec2(dFdx(g.x),dFdx(g.y))/vec2(8,18),vec2(dFdy(g.x),dFdy(g.y))/vec2(8,18)).a;
+ float rim=max(smoothstep(.8,1.,v),smoothstep(.8,1.,abs(uv.x*2.-1.)));
+ vec3 base=mix(vec3(.13,.015,.07),vec3(.34,.05,.17),v),txt=mix(vec3(.95,.33,.55),vec3(1,.75,.79),v);
+ txt=mix(txt,vec3(1,.96,.9),rim);if((r+i)%3==0)txt=vec3(1,.9,.91);
+ if(i==21&&c==1&&r==5)txt=vec3(1,.96,.88);
+ if(i>=32){base=vec3(.01,.08,.06);txt=mix(vec3(.15,.8,.5),vec3(.7,1,.85),v);}
+ base+=rim*.12*(i<32?vec3(1,.7,.7):vec3(.2,.8,.5));
+ o=vec4(mix(base,txt,ink),1);}`);
+ point=prog(`layout(location=0)in vec3 p;layout(location=1)in vec4 c;uniform mat4 m;uniform float z;out vec4 k;void main(){k=c;gl_Position=m*vec4(p,1);gl_PointSize=clamp(z/gl_Position.w,2.,11.);}`,
+ `in vec4 k;out vec4 o;void main(){float r=length(gl_PointCoord-.5)*2.;o=vec4(k.rgb,k.a*max(0.,1.-r));}`);
+ const tex=gl.createTexture();gl.bindTexture(3553,tex);gl.texImage2D(3553,0,6408,6408,5121,at);gl.generateMipmap(3553);gl.texParameteri(3553,10241,9987);gl.texParameteri(3553,10242,33071);gl.texParameteri(3553,10243,33071);
+ const an=gl.getExtension('EXT_texture_filter_anisotropic');if(an)gl.texParameterf(3553,an.TEXTURE_MAX_ANISOTROPY_EXT,8);
+ const mk=(data,sizes,st)=>{const a=gl.createVertexArray();gl.bindVertexArray(a);const b=gl.createBuffer();gl.bindBuffer(34962,b);gl.bufferData(34962,data.byteLength,35048);let off=0;sizes.forEach((n,j)=>{gl.enableVertexAttribArray(j);gl.vertexAttribPointer(j,n,5126,false,st*4,off*4);off+=n});return[a,b]};
+ [va,vb]=mk(verts,[3,3],6);const ib=gl.createBuffer();gl.bindBuffer(34963,ib);gl.bufferData(34963,new Uint32Array(index),35044);
+ [pa,pb]=mk(pts,[3,4],7);
+ for(let n=0;n<ND;n++){const i=n%41,C=i<32?3:1,R=i<32?14:i<37?8:i<40?12:30,r=(n/41|0)%R,c=(n/41/R|0)%C,p=strokes[(i*42+r*3+c)%143];if(!p.length)continue;const s=p[M.random()*p.length|0];
+  dust.push({i,a:(c+s[0])/C,b:1-(r+s[1])/R,sx:M.random()*7-3.5,sy:M.random()*8-4,sz:M.random()*5-2.5,h:M.random()})}}
+function camera(t){
+ const orb=t=>{const k=sm(0,11,t),az=1.7*k,el=mix(.1,.85,k),d=mix(7.6,6.2,k),tg=[0,mix(.15,-.1,k),0];return{e:[tg[0]+d*M.cos(el)*M.sin(az),tg[1]+d*M.sin(el),d*M.cos(el)*M.cos(az)],t:tg,up:[0,1,0]}};
+ const close=t=>{const g=sm(19,23,t),u=mix(-.04,0,g),v=mix(.63,.643,g),p=P(21,u,v,t),du=norm(sub(P(21,u+.02,v,t),p)),dv=norm(sub(P(21,u,v+.01,t),p));let n=norm(cross(du,dv));if(n[1]<0)n=n.map(a=>-a);const d=mix(1.35,1.2,g);return{e:p.map((a,j)=>a+n[j]*d),t:p,up:dv,d}};
+ const w=M.pow(cl((t-10.6)/8.4),1.6)*(1-sm(23.6,27.6,t)),end=sm(23.6,28,t);
+ let a=orb(M.min(t,11));
+ if(end>0){const az=1.7+.5*end,el=mix(.85,.5,end),d=mix(6.2,8.2,end),tg=[0,mix(-.1,-.75,end),0];a={e:[d*M.cos(el)*M.sin(az),tg[1]+d*M.sin(el),d*M.cos(el)*M.cos(az)],t:tg,up:[0,1,0]}}
+ if(w<=0)return{...a,near:0,focus:0};
+ const c=close(t),ww=sm(0,1,w),off=V(sub(a.e,a.t),sub(c.e,c.t),ww),tg=V(a.t,c.t,sm(0,.7,w)),len=M.exp(mix(M.log(M.hypot(...sub(a.e,a.t))),M.log(c.d),ww)),o=norm(off);
+ return{e:tg.map((q,j)=>q+o[j]*len),t:tg,up:norm(V(a.up,c.up,ww)),near:sm(.35,.85,w),focus:len*.97}}
+function matrix(c){const z=norm(sub(c.e,c.t)),a=norm(cross(c.up,z)),b=cross(z,a),f=1/M.tan(.305),n=.05,fr=60,A=(fr+n)/(n-fr),B=2*fr*n/(n-fr),sx=f/.5625;
+ return new Float32Array([sx*a[0],f*b[0],A*z[0],-z[0],sx*a[1],f*b[1],A*z[1],-z[1],sx*a[2],f*b[2],A*z[2],-z[2],-sx*dot(a,c.e),-f*dot(b,c.e),-A*dot(z,c.e)+B,dot(z,c.e)])}
+function flower(t){
+ let o=0;for(let i=0;i<N;i++)for(let b=0;b<NV;b++)for(let a=0;a<NU;a++){const u=a/(NU-1),v=b/(NV-1),p=P(i,u*2-1,v,t);verts.set(p,o);verts[o+3]=u;verts[o+4]=v;verts[o+5]=i;o+=6}
+ const c=camera(t),m=matrix(c);gl.viewport(0,0,1080,1920);gl.clearColor(0,0,0,0);gl.clear(16640);gl.enable(2929);
+ const g=sm(.1,2.45,t),solid=sm(1.9,3.6,t);
+ if(solid>0){gl.useProgram(surf);gl.bindVertexArray(va);gl.bindBuffer(34962,vb);gl.bufferSubData(34962,0,verts);gl.uniformMatrix4fv(gl.getUniformLocation(surf,'m'),false,m);gl.uniform1f(gl.getUniformLocation(surf,'near'),c.near);gl.uniform1f(gl.getUniformLocation(surf,'focus'),c.focus);
+  gl.disable(3042);gl.enable(32823);gl.polygonOffset(1,1);gl.drawElements(4,index.length,5125,0)}
+ let n=0;const put=(p,col,al)=>{pts.set(p,n);pts.set(col,n+3);pts[n+6]=al;n+=7};
+ const al=mix(.85,.18,solid)*(1-sm(11,17,t)*(1-sm(24,27,t)));
+ if(al>.01)for(const d of dust){const fu=d.a*(NU-1),fv=d.b*(NV-1),a=M.min(fu|0,NU-2),b=M.min(fv|0,NV-2),q=(d.i*NU*NV+b*NU+a)*6,p=[0,1,2].map(j=>mix(mix(verts[q+j],verts[q+6+j],fu-a),mix(verts[q+NU*6+j],verts[q+NU*6+6+j],fu-a),fv-b));
+  put(g<1?V([d.sx,d.sy,d.sz],p,sm(0,1,g*1.4-d.h*.4)):p,d.i>31?[.5,1,.75]:d.h>.8?[1,.93,.85]:[1,.48,.68],al*(.7+.3*M.sin(t*3+d.h*40)))}
+ const hx=1-sm(5,9,t);if(hx>0)for(let k=0;k<260;k++){const s=k/260,a=s*PI*7+t*1.1,r=1.15-.35*s;put([r*M.cos(a),-.5+2.3*s,r*M.sin(a)],k%2?[1,.8,.65]:[1,.67,.74],hx*sm(.2,1.5,t))}
+ gl.useProgram(point);gl.bindVertexArray(pa);gl.bindBuffer(34962,pb);gl.bufferSubData(34962,0,pts.subarray(0,n));gl.uniformMatrix4fv(gl.getUniformLocation(point,'m'),false,m);gl.uniform1f(gl.getUniformLocation(point,'z'),36);
+ gl.enable(3042);gl.blendFunc(770,1);gl.depthMask(false);gl.drawArrays(0,0,n/7);gl.depthMask(true)}
+function star(px,py,r,col){x.fillStyle=col;x.beginPath();for(let k=0;k<8;k++){const a=k*PI/4,q=k%2?r*.18:r;x.lineTo(px+q*M.cos(a),py+q*M.sin(a))}x.fill()}
+function sky(t){x.fillStyle='#0c0410';x.fillRect(0,0,1080,1920);
+ for(const[cx,cy,r,c]of[[200,600,700,'#3b123244'],[900,1100,800,'#2a154544'],[400,1700,650,'#4a102b33']]){const X=cx+40*M.sin(t*.15+cy),g=x.createRadialGradient(X,cy,0,X,cy,r);g.addColorStop(0,c);g.addColorStop(1,'#0000');x.fillStyle=g;x.fillRect(0,0,1080,1920)}
+ for(let k=0;k<190;k++){const h=q=>(M.sin(k*q)*43758.5%1+1)%1;x.globalAlpha=.25+.5*M.abs(M.sin(t*.7+k));x.fillStyle='#ffe9ef';x.fillRect(h(12.9)*1080,(h(78.2)*1920+t*4)%1920,2,2);if(k%31==0)star(h(12.9)*1080,h(78.2)*1920,6+10*M.max(0,M.sin(t*1.7+k)),'#ffe0d4')}x.globalAlpha=1}
+function title(t){const a=1-sm(3.29,3.92,t);if(!a)return;const y=-50*(1-a);x.save();x.globalAlpha=a;x.textAlign='center';x.shadowColor='#ef548ca1';x.shadowBlur=28;
+ x.fillStyle='#ffacbd';x.font='34px "Instrument Serif",serif';x.letterSpacing='14px';x.fillText('POV',547,210+y);x.letterSpacing='0px';star(455,198+y,13,'#ffcbb0');star(625,198+y,13,'#ffcbb0');
+ x.fillStyle='#fff4e5';x.font='68px "Instrument Serif",serif';x.fillText('I coded you a rose that says',540,310+y);
+ x.fillStyle='#ffc7ce';x.font='italic 150px "Instrument Serif",serif';x.fillText('“I love you”',540,450+y);
+ x.fillStyle='#fff4e5';x.font='68px "Instrument Serif",serif';x.fillText('in 143 languages.',540,540+y);x.restore()}
+/* music */
+let ac,master,dest;
+function music(){ac=new AudioContext();master=ac.createGain();master.gain.value=.5;dest=ac.createMediaStreamDestination();master.connect(ac.destination);master.connect(dest);
+ const T=ac.currentTime+.05,tone=(n,s,d,v,type,att)=>{const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=440*2**((n-69)/12);g.gain.setValueAtTime(0,T+s);g.gain.linearRampToValueAtTime(v,T+s+att);g.gain.exponentialRampToValueAtTime(.0001,T+s+d);o.connect(g).connect(master);o.start(T+s);o.stop(T+s+d)};
+ const ch=[[50,57,65],[46,53,62],[53,60,69],[48,55,64]];
+ for(let b=0;b<8;b++){const c=ch[b%4],s=b*3.5,sw=(b==1||b==3||b==5||b==7)?1.5:1;c.forEach(n=>tone(n,s,M.min(4,28-s),.05*sw,'triangle',1.2));
+  for(let k=0;k<8;k++){tone(c[k%3]+12,s+k*.4375,.7,.06,'sine',.01);if(k%2==0)tone(c[0]-12,s+k*.4375,.3,.09,'sine',.02)}
+  [0,2,1].forEach((j,k)=>tone(c[j]+(b<2?24:36),s+k*1.1,1.6,.045,'sine',.005))}}
+/* loop */
+let t0,paused=false,T=0,rec,ok=false;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function frame(now){if(!paused){t0??=now;T=(now-t0)/1000;if(rec&&T>=28){rec.stop();rec=null;ac.close()}T%=28}
+ const t=reduce&&!rec?9.5:T;sky(t);if(ok){flower(t);x.drawImage(glc,0,0)}title(reduce&&!rec?0:t);requestAnimationFrame(frame)}
+function toggle(){paused=!paused;if(!paused)t0=performance.now()-T*1000}
+out.onclick=()=>{if(!rec)toggle()};
+onkeydown=e=>{if(e.code=='Space'||e.code=='Enter'){e.preventDefault();if(!rec&&!e.repeat)toggle()}
+ if(e.code=='KeyR'&&!rec&&ok){music();const s=out.captureStream(30);s.addTrack(dest.stream.getAudioTracks()[0]);const chunks=[],type=['video/mp4','video/webm'].find(m=>MediaRecorder.isTypeSupported(m));rec=new MediaRecorder(s,{mimeType:type,videoBitsPerSecond:12e6});rec.ondataavailable=e=>chunks.push(e.data);
+  rec.onstop=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(chunks,{type}));a.download='rose-for-'+NAME+'.'+type.split('/')[1];a.click()};rec.start();paused=false;t0=performance.now()}};
+(async()=>{try{await Promise.race([Promise.all([document.fonts.load('70px "Instrument Serif"'),document.fonts.load('italic 150px "Instrument Serif"')]),new Promise(r=>setTimeout(r,2500))])}catch{}
+ if(gl){try{atlas();init();ok=true}catch(e){console.error(e)}}
+ if(ok)requestAnimationFrame(frame);else{sky(0);title(0);x.textAlign='center';x.font='italic 90px serif';x.fillStyle='#ffc7ce';x.fillText('I love you, '+NAME,540,1150);star(540,950,90,'#ef548c')}})();
+</script>
